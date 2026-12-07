@@ -19,9 +19,9 @@ geophysics, tectonic geodesy, seismic cycles, inverse problems.
 ## News
 
 - **[12/2026]** At AGU26, San Francisco:
-  - **Tue 12/8:** Talk G21A-05, *A Wide-Area Joint Geodetic View of Backarc Deformation Along the Peru–Chile Margin*, in session G21A *Plate Motion, Continental Deformation, and Interseismic Strain Accumulation*.
-  - **Wed 12/9:** Co-convening session G019 *Subduction Zone Deformation Throughout the Earthquake Cycle: Observations and Models* with Elizabeth Sherrill (GEOMAR) and Nicolás Castro Perdomo (Indiana University).
-  - **Thu 12/10:** GeoBurst talk NS41A-04 and poster NS41C-1744, *Soil Moisture and Land Subsidence in California's Tulare Basin from InSAR Closure Phase and Deformation Time Series*.
+  - **Tue 12/8:** Talk on a wide-area joint geodetic view of backarc deformation along the Peru–Chile margin (G21A-05, *Plate Motion, Continental Deformation, and Interseismic Strain Accumulation I*).
+  - **Wed 12/9:** Co-convening a session on subduction zone deformation throughout the earthquake cycle, with Elizabeth Sherrill (GEOMAR) and Nicolás Castro Perdomo (Indiana University) (G34A, *Subduction Zone Deformation Throughout the Earthquake Cycle: Observations & Models II*, Oral).
+  - **Thu 12/10:** Soil moisture and land subsidence in California's Tulare Basin from InSAR closure phase and deformation time series (GeoBurst talk NS41A-04; poster NS41C-1744).
 - **[10/2026]** Our Bayesian co- and postseismic slip model of the 2023 Türkiye–Syria earthquake doublet, led by Leonid Pereiaslov, is out in [Seismological Research Letters](https://doi.org/10.1785/0220260122).
 - **[09/2026]** Our study of the 2025 Santorini–Kolumbo earthquake swarm, led by John Wilding and Taiyi Wang, is out in [Science Advances](https://doi.org/10.1126/sciadv.aec3198). A dike intrusion triggered an M<sub>w</sub> 6.2 aseismic slip transient on the Amorgos fault.
 - **[08/2026]** Presented our soil closure-phase work in the Kaweah Basin, CA, at the IEEE IGARSS meeting in Washington, DC.
